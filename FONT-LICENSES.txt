@@ -1,0 +1,17 @@
+Third-Party Font Licenses
+=========================
+
+Bundled Vazirmatn fonts:
+  - resource-pack/assets/minecraft/font/smooth_persian.ttf      (Vazirmatn-Bold.ttf, v33.003)
+  - resource-pack/assets/minecraft/font/smooth_persian_bold.ttf (Vazirmatn-Black.ttf, v33.003)
+
+Author: Saber Rastikerdar
+License: SIL Open Font License 1.1 (OFL-1.1)
+Upstream: https://github.com/rastikerdar/vazirmatn
+
+Full OFL-1.1 license text: https://openfontlicense.org/open-font-license-official-text/
+
+These font files include baseline joining bridges and Persian glyph remapping for
+Minecraft's font renderer. Modified builds are distributed under the names
+smooth_persian.ttf and smooth_persian_bold.ttf in accordance with OFL-1.1
+reserved font name requirements.
