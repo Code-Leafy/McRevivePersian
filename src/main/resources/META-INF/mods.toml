@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[32,)"
+license="MIT"
+
+[[mods]]
+modId="smoothpersian"
+version="2.4.0"
+displayName="SmoothPersianUniversal"
+description='''All-in-one Persian fix (zero resource pack required!): bundled Vazirmatn fonts, MC-188274 shaping, EditBox RTL & crisp bold offset (26.1/26.2+).
+Works standalone on Forge, NeoForge, Fabric, Quilt, Paper, Purpur, Spigot, Folia, Velocity & BungeeCord.'''

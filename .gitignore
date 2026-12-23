@@ -1,0 +1,24 @@
+# Build outputs & portable toolchain
+_toolchain/
+build/
+dist/
+*.class
+*.jar
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp

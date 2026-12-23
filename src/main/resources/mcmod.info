@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "smoothpersian",
+    "name": "SmoothPersianUniversal",
+    "description": "Universal Persian shaping fix (pair with SmoothPersianFont.zip). On 1.8-1.15.2 clients, use SmoothPersianFont.zip legacy bitmaps and run this JAR on the server.",
+    "version": "2.4.0",
+    "mcversion": "1.7.10-1.12.2",
+    "authorList": ["SmoothPersian"]
+  }
+]

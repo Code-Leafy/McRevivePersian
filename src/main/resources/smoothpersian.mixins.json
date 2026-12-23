@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "ir.smoothpersian.mixin",
+  "plugin": "ir.smoothpersian.mixin.SmoothPersianMixinPlugin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "ArabicShapingMixin",
+    "BidiMixin"
+  ],
+  "client": [
+    "EditBoxMixin26",
+    "TrueTypeBoldMixin26",
+    "ChatComponentMixin26"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

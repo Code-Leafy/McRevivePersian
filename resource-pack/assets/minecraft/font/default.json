@@ -1,0 +1,21 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "minecraft:smooth_persian.ttf",
+      "shift": [0.0, 1.0],
+      "size": 9.0,
+      "oversample": 8.0,
+      "skip": [
+        " !\"#$%&'()*+,-./",
+        "0123456789:;<=>?@",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "[\\]^_`",
+        "abcdefghijklmnopqrstuvwxyz",
+        "{|}~",
+        "\ufb01\ufb02\ufb03\ufb04",
+        "\ufffc\ufffd"
+      ]
+    }
+  ]
+}

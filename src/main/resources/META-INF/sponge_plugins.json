@@ -1,0 +1,23 @@
+{
+  "loader": {
+    "name": "java_plain",
+    "version": "1.0"
+  },
+  "license": "MIT",
+  "global": {
+    "version": "2.4.0",
+    "contributors": [
+      {
+        "name": "SmoothPersian"
+      }
+    ],
+    "description": "All-in-one Persian shaping, bundled Vazirmatn pack auto-host, and bold fix for Sponge API 8+."
+  },
+  "plugins": [
+    {
+      "id": "smoothpersian",
+      "name": "SmoothPersianUniversal",
+      "entrypoint": "ir.smoothpersian.sponge.SmoothPersianSponge"
+    }
+  ]
+}

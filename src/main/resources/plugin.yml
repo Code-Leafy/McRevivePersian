@@ -1,0 +1,16 @@
+name: SmoothPersianUniversal
+version: 2.4.0
+main: ir.smoothpersian.spigot.SmoothPersianSpigot
+author: SmoothPersian
+description: All-in-one Persian shaping, bundled Vazirmatn assets, EditBox RTL (mod 26.1/26.2+), and vector bold fix.
+folia-supported: true
+softdepend: [packetevents, ViaVersion]
+commands:
+  smoothpersian:
+    description: Check status or reload SmoothPersianUniversal config.
+    usage: /smoothpersian [reload]
+    permission: smoothpersian.admin
+permissions:
+  smoothpersian.admin:
+    description: Reload SmoothPersianUniversal configuration.
+    default: op

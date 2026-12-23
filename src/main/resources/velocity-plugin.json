@@ -1,0 +1,8 @@
+{
+  "id": "smoothpersian",
+  "name": "SmoothPersianUniversal",
+  "version": "2.4.0",
+  "description": "Universal Persian shaping & bold fix. Pair w/ SmoothPersianFont.zip for smooth typography & U+FC00 shield.",
+  "authors": ["SmoothPersian"],
+  "main": "ir.smoothpersian.velocity.SmoothPersianVelocity"
+}

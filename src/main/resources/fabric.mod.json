@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothpersian",
+  "version": "2.4.0",
+  "name": "SmoothPersianUniversal",
+  "description": "All-in-one Persian fix (zero resource pack required!): bundled smooth Vazirmatn fonts, MC-188274 shaping, Server Links/chat/GUI fix, crisp bold offset, and EditBox RTL (26.1/26.2+). Optional SmoothPersianFont.zip is only needed for unmodded vanilla server players.",
+  "authors": ["SmoothPersian"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "smoothpersian.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "minecraft": ">=1.16.2"
+  }
+}

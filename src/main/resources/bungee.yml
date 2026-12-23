@@ -1,0 +1,5 @@
+name: SmoothPersianUniversal
+version: 2.4.0
+main: ir.smoothpersian.bungee.SmoothPersianBungee
+author: SmoothPersian
+description: Universal Persian shaping & bold fix. Pair w/ SmoothPersianFont.zip!

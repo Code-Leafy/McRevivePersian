@@ -1,0 +1,27 @@
+# SmoothPersianUniversal v2.3 configuration (ZERO setup needed!)
+# Compatible with Paper / Purpur / Spigot / Folia / Cardboard (1.7.10 - 26.4.2+)
+
+# Controls when to emit U+FC00..U+FC94 ICU4J-shielded glyphs:
+#   AUTO   - Only for players whose resource pack finished loading (SAFE default — zero tofu!)
+#   ALWAYS - Always emit U+FC00..U+FC94
+#   NEVER  - Never emit U+FC00..U+FC94 (normalize Arabic->Persian + LRM username anchoring only)
+shield-mode: AUTO
+
+# When true (and shield active), rewrites bold Persian segments to bold=false + font="minecraft:persian_bold"
+# so vanilla clients render true vector Vazirmatn-Black with ZERO hollow gap or doubled dots!
+persian-bold-font: true
+
+# Automatically apply pure-Java visual BiDi reordering for legacy clients (< 1.16.2).
+legacy-bidi: true
+
+# FULL-AUTOMATIC built-in HTTP pack host (ON by default!):
+# Automatically picks a free port (25580-25599), detects public IPv4, builds SmoothPersianFont.zip
+# from this JAR's own bundled assets, and pushes it on join if server.properties has no pack set.
+# (On strict shared hosts/NAT where extra ports are blocked, clients gracefully fall back with zero errors.)
+auto-host-pack: true
+pack-host: "0.0.0.0"
+pack-port: 25580
+pack-public-url: ""
+
+# Log resource pack load state changes to console.
+debug: false

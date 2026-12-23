@@ -1,0 +1,8 @@
+id: smoothpersian
+name: SmoothPersianUniversal
+main: ir.smoothpersian.geyser.SmoothPersianGeyserExtension
+api: 2.0.0
+version: 2.4.0
+authors:
+  - SmoothPersian
+description: Universal Persian fix for Bedrock/Geyser players (native Bedrock shaping + safe U+FC00..U+FC94 unshield helper).
